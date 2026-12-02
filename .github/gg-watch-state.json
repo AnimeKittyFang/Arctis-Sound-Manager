@@ -1,6 +1,6 @@
 {
-  "version": "124.0.0",
-  "checked_at": "2026-11-18T18:11:49.189682+00:00",
+  "version": "125.0.0",
+  "checked_at": "2026-12-02T07:02:48.065334+00:00",
   "edevice_files": [
     "ae2-150.edevice",
     "aeon_pro_controller.edevice",
@@ -621,10 +621,12 @@
     "standard-app-boilerplate.device": "26725cb825f926cdda9ef0bb1ac4f7ec4528f8612f447895ae26101f676cabab",
     "standard-boilerplate.device": "27325dd70c0c16f76fcc5fb77c35e5e2ce138abe164ff28e146c36301b6bbe79"
   },
-  "presets_added": [],
-  "new_files": [],
-  "changed_specs": [
-    "standard-boilerplate.device"
+  "presets_added": [
+    "Gears of War_ E-Day [Game].json",
+    "Moon Sweepers [Game].json",
+    "STAR WARS Zero Company™ [Game].json"
   ],
+  "new_files": [],
+  "changed_specs": [],
   "issue": null
 }
