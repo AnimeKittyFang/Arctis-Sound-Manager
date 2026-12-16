@@ -1,6 +1,6 @@
 {
-  "version": "125.0.0",
-  "checked_at": "2026-12-02T07:02:48.065334+00:00",
+  "version": "126.0.0",
+  "checked_at": "2026-12-16T19:30:44.004946+00:00",
   "edevice_files": [
     "ae2-150.edevice",
     "aeon_pro_controller.edevice",
@@ -622,9 +622,9 @@
     "standard-boilerplate.device": "27325dd70c0c16f76fcc5fb77c35e5e2ce138abe164ff28e146c36301b6bbe79"
   },
   "presets_added": [
-    "Gears of War_ E-Day [Game].json",
-    "Moon Sweepers [Game].json",
-    "STAR WARS Zero Company™ [Game].json"
+    "Resonance_ A Plague Tale Legacy [Game].json",
+    "Rob Run [Game].json",
+    "Warhammer_ Vermintide 2 [Game].json"
   ],
   "new_files": [],
   "changed_specs": [],
